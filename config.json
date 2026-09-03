@@ -3,7 +3,69 @@
   "authors": [
     "Gove Allen"
   ],
+  "chapterLabel": "Chapter",
   "appSlug": "18ce",
   "pagesProjectName": "book-18ce",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "alpha": {
+      "chapters": [
+        {
+          "id": "introduction",
+          "title": "Finding Your Eighteenth-Century Voice",
+          "filename": "1.html"
+        },
+        {
+          "id": "greetings-and-address",
+          "title": "Meetings, Partings, and Forms of Address",
+          "filename": "2.html"
+        },
+        {
+          "id": "pronouns-and-verbs",
+          "title": "Pronouns and the Everyday Verbs",
+          "filename": "3.html"
+        },
+        {
+          "id": "sentence-building",
+          "title": "Negatives, Contractions, and Questions",
+          "filename": "4.html"
+        },
+        {
+          "id": "descriptive-language",
+          "title": "Adjectives, Adverbs, and Comparisons",
+          "filename": "5.html"
+        },
+        {
+          "id": "conjunctions-and-connectors",
+          "title": "Joining Ideas: Conjunctions and Connectors",
+          "filename": "6.html"
+        },
+        {
+          "id": "color-and-flavor",
+          "title": "Proverbs, Exclamations, and Genteel Profanity",
+          "filename": "7.html"
+        },
+        {
+          "id": "speech-and-station",
+          "title": "Speaking by Station: Polite, Low, and Women's Speech",
+          "filename": "8.html"
+        },
+        {
+          "id": "african-american-speech",
+          "title": "The Speech of Enslaved and Free Black Virginians",
+          "filename": "9.html"
+        },
+        {
+          "id": "practice-and-performance",
+          "title": "Building Your Character's Voice",
+          "filename": "10.html"
+        },
+        {
+          "id": "quick-reference",
+          "title": "Quick-Reference Appendix",
+          "filename": "11.html"
+        }
+      ]
+    }
+  }
 }

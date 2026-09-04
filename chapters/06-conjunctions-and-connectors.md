@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Use *for* in the period sense of "because" in ordinary conversation.
->2. Use period-flavored subordinating conjunctions such as *ere*, *lest*, and *except*.
->3. Use *else*, *only*, and *for that* as casual connectors, and recognize when they had already begun to sound old-fashioned.
+1. Use *for* in the period sense of "because" in ordinary conversation.
+2. Use period-flavored subordinating conjunctions such as *ere*, *lest*, and *except*.
+3. Use *else*, *only*, and *for that* as casual connectors, and recognize when they had already begun to sound old-fashioned.
 :::
 :::
 

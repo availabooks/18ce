@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Use period proverbs and stock phrases to add texture to improvised dialogue.
->2. Choose interjections and filler words appropriate to the eighteenth century rather than the twenty-first.
->3. Use mild religious exclamations the way genteel eighteenth-century speakers actually did, without anachronism.
+1. Use period proverbs and stock phrases to add texture to improvised dialogue.
+2. Choose interjections and filler words appropriate to the eighteenth century rather than the twenty-first.
+3. Use mild religious exclamations the way genteel eighteenth-century speakers actually did, without anachronism.
 :::
 :::
 

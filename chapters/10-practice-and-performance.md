@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Select a small, consistent set of period speech features suited to a specific character.
->2. Convert modern sentences into period-appropriate speech under real-time conversational pressure.
->3. Identify and correct the most common ways interpreters overdo or underdo period language.
+1. Select a small, consistent set of period speech features suited to a specific character.
+2. Convert modern sentences into period-appropriate speech under real-time conversational pressure.
+3. Identify and correct the most common ways interpreters overdo or underdo period language.
 :::
 :::
 

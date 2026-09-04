@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Explain why sounding "of the period" matters for first-person historical interpretation.
->2. Describe how attitudes toward "correct" English were changing in Britain and Virginia around 1770.
->3. Identify the guiding principle this book uses to decide how much period speech to use for a given character.
+1. Explain why sounding "of the period" matters for first-person historical interpretation.
+2. Describe how attitudes toward "correct" English were changing in Britain and Virginia around 1770.
+3. Identify the guiding principle this book uses to decide how much period speech to use for a given character.
 :::
 :::
 

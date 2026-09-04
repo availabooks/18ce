@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Describe why the English spoken by enslaved and free Black Virginians in the 1770s cannot be reduced to a single, uniform dialect.
->2. Summarize the two competing scholarly explanations for the origins of African American English, and why the debate matters for interpretation.
->3. Identify a small set of widely documented grammatical features from the historical record, and explain why they should be used selectively and grounded in a specific character's biography.
+1. Describe why the English spoken by enslaved and free Black Virginians in the 1770s cannot be reduced to a single, uniform dialect.
+2. Summarize the two competing scholarly explanations for the origins of African American English, and why the debate matters for interpretation.
+3. Identify a small set of widely documented grammatical features from the historical record, and explain why they should be used selectively and grounded in a specific character's biography.
 :::
 :::
 

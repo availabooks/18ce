@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Place adjectives after the noun for period-appropriate emphasis, particularly in praise of a person's character.
->2. Use certain adjectives as adverbs, in the period manner, without the modern *-ly* ending.
->3. Form comparisons the eighteenth-century way, including uses that would be considered errors today.
+1. Place adjectives after the noun for period-appropriate emphasis, particularly in praise of a person's character.
+2. Use certain adjectives as adverbs, in the period manner, without the modern *-ly* ending.
+3. Form comparisons the eighteenth-century way, including uses that would be considered errors today.
 :::
 :::
 

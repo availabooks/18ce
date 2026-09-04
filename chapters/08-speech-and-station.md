@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Recognize the specialized vocabulary of "polite" or courtly speech and the situations that called for it.
->2. Use the rambling, emphatic, money-conscious patterns typical of "low" or plain speech.
->3. Identify a small number of speech habits associated, in period sources, with women's conversation.
+1. Recognize the specialized vocabulary of "polite" or courtly speech and the situations that called for it.
+2. Use the rambling, emphatic, money-conscious patterns typical of "low" or plain speech.
+3. Identify a small number of speech habits associated, in period sources, with women's conversation.
 :::
 :::
 

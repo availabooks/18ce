@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Decide whether and how sparingly to use *thou/thee/thine* forms for a given character.
->2. Use period forms of *to be*, *to have*, and *to do*, including forms that have since fallen out of standard use.
->3. Recognize where subject-verb agreement was still unsettled in the 1770s, and use that flexibility in your own speech.
+1. Decide whether and how sparingly to use *thou/thee/thine* forms for a given character.
+2. Use period forms of *to be*, *to have*, and *to do*, including forms that have since fallen out of standard use.
+3. Recognize where subject-verb agreement was still unsettled in the 1770s, and use that flexibility in your own speech.
 :::
 :::
 

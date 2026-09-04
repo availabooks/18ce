@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Open and close a conversation using period-appropriate greetings and farewells.
->2. Choose the correct title — Mr., Mrs., Miss, Sir, Madam, Colonel, or a kinship term — for a given character and relationship.
->3. Use "words of course," the small ritual phrases that acknowledged a social intrusion, in guest interactions.
+1. Open and close a conversation using period-appropriate greetings and farewells.
+2. Choose the correct title — Mr., Mrs., Miss, Sir, Madam, Colonel, or a kinship term — for a given character and relationship.
+3. Use "words of course," the small ritual phrases that acknowledged a social intrusion, in guest interactions.
 :::
 :::
 

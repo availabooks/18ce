@@ -2,11 +2,9 @@
 Learning Objectives
 
 ::: {.objectives}
->:
->
->1. Form period-appropriate negative statements, including emphatic double negatives, for lower-status characters.
->2. Use contractions that were already common in eighteenth-century conversation.
->3. Ask questions the way a Virginian of 1770 would, including the negative question and the "have I" construction.
+1. Form period-appropriate negative statements, including emphatic double negatives, for lower-status characters.
+2. Use contractions that were already common in eighteenth-century conversation.
+3. Ask questions the way a Virginian of 1770 would, including the negative question and the "have I" construction.
 :::
 :::
 

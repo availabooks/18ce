@@ -58,15 +58,15 @@ Because so much of eighteenth-century social life ran on visible rank, the langu
 
 The chapters that follow move roughly from the building blocks of a conversation outward to the finer points of characterization:
 
-- **[Meetings, Partings, and Forms of Address](greetings-and-address){.book-link}** — how people greeted, took leave of, and addressed one another by rank and relationship.
-- **[Pronouns and the Everyday Verbs](pronouns-and-verbs){.book-link}** — *thou*, *you*, and the period forms of *to be*, *to have*, and *to do*.
-- **[Negatives, Contractions, and Questions](sentence-building){.book-link}** — the mechanics of building a sentence.
-- **[Adjectives, Adverbs, and Comparisons](descriptive-language){.book-link}** — describing things the eighteenth-century way.
-- **[Joining Ideas: Conjunctions and Connectors](conjunctions-and-connectors){.book-link}** — linking clauses like a period speaker.
-- **[Proverbs, Exclamations, and Genteel Profanity](color-and-flavor){.book-link}** — the seasoning that makes speech sound lived-in.
-- **[Speaking by Station](speech-and-station){.book-link}** — polite, low, and women's speech as distinct registers.
-- **[The Speech of Enslaved and Free Black Virginians](african-american-speech){.book-link}** — a careful introduction to a complex and still-developing field of research.
-- **[Building Your Character's Voice](practice-and-performance){.book-link}** — practical exercises for putting it all together.
-- **[Quick-Reference Appendix](quick-reference){.book-link}** — tables and lists to keep at your elbow.
+- [**Meetings, Partings, and Forms of Address**](greetings-and-address){.book-link} — how people greeted, took leave of, and addressed one another by rank and relationship.
+- [**Pronouns and the Everyday Verbs**](pronouns-and-verbs){.book-link} — *thou*, *you*, and the period forms of *to be*, *to have*, and *to do*.
+- [**Negatives, Contractions, and Questions**](sentence-building){.book-link} — the mechanics of building a sentence.
+- [**Adjectives, Adverbs, and Comparisons**](descriptive-language){.book-link} — describing things the eighteenth-century way.
+- [**Joining Ideas: Conjunctions and Connectors**](conjunctions-and-connectors){.book-link} — linking clauses like a period speaker.
+- [**Proverbs, Exclamations, and Genteel Profanity**](color-and-flavor){.book-link} — the seasoning that makes speech sound lived-in.
+- [**Speaking by Station**](speech-and-station){.book-link} — polite, low, and women's speech as distinct registers.
+- [**The Speech of Enslaved and Free Black Virginians**](african-american-speech){.book-link} — a careful introduction to a complex and still-developing field of research.
+- [**Building Your Character's Voice**](practice-and-performance){.book-link} — practical exercises for putting it all together.
+- [**Quick-Reference Appendix**](quick-reference){.book-link} — tables and lists to keep at your elbow.
 
 Read the chapters in order the first time through; after that, treat this as a reference to dip into as you build out a specific character.

@@ -4,13 +4,13 @@ Learning Objectives
 ::: {.objectives}
 1. Explain why sounding "of the period" matters for first-person historical interpretation.
 2. Describe how attitudes toward "correct" English were changing in Britain and Virginia around 1770.
-3. Identify the guiding principle this book uses to decide how much period speech to use for a given character.
+3. Identify the guiding principle I use to decide how much period speech to use for a given character.
 :::
 :::
 
-Most of us can read eighteenth-century English without much trouble. Letters, diaries, court records, novels, and newspapers from the period are full of words and turns of phrase that look old-fashioned but rarely stump us for long. Speaking it convincingly is a different skill entirely. A first-person interpreter has to produce that language on the fly, in front of guests, while also managing everything else that comes with playing a character — posture, task, relationships, the conversation's direction. This book exists to make that one piece of the job easier.
+Most of us can read eighteenth-century English without much trouble. Letters, diaries, court records, novels, and newspapers from the period are full of words and turns of phrase that look old-fashioned but rarely stump us for long. Speaking it convincingly is a different skill entirely. A first-person interpreter has to produce that language on the fly, in front of guests, while also managing everything else that comes with playing a character — posture, task, relationships, the conversation's direction. I wrote this to make that one piece of the job easier.
 
-It will not try to teach you an accent. Scholars who study historical pronunciation will tell you, honestly, that we know far less than we'd like about how ordinary Virginians actually sounded in 1770. Regional and social accents varied enormously, evidence is thin, and confident claims about pronunciation are usually overconfident. What we *can* reconstruct with reasonable confidence is **usage** — the words people chose, the grammar they used, the phrases that marked a speaker as polite or plain, young or old, gentry or middling or poor. That is the territory this book covers: word choice, sentence structure, and vocabulary, built from letters, diaries, plays, sermons, court records, and grammar books written by the people who actually lived through the period.
+It will not try to teach you an accent. Scholars who study historical pronunciation will tell you, honestly, that we know far less than we'd like about how ordinary Virginians actually sounded in 1770. Regional and social accents varied enormously, evidence is thin, and confident claims about pronunciation are usually overconfident. What we *can* reconstruct with reasonable confidence is **usage** — the words people chose, the grammar they used, the phrases that marked a speaker as polite or plain, young or old, gentry or middling or poor. That is the territory I cover here: word choice, sentence structure, and vocabulary, built from letters, diaries, plays, sermons, court records, and grammar books written by the people who actually lived through the period.
 
 ## English Without a Referee
 
@@ -30,9 +30,9 @@ The upshot for you as an interpreter: in 1770, educated Virginians cared about c
 
 ## Elaborated, Not Formal
 
-Here is the single most useful idea in this whole book, so it's worth stating plainly: **eighteenth-century speech was more elaborate than ours, but it was not, in most situations, more formal.**
+Here is the single most useful idea in this whole book, so I'll state it plainly: **eighteenth-century speech was more elaborate than ours, but it was not, in most situations, more formal.**
 
-Modern interpreters new to the material often overcorrect toward formality — stiff postures, stately vocabulary, everyone sounding like they're reading a proclamation. That's a mistake for nearly every character except when a scene specifically calls for formal or "polite" register (which this book covers in [Speaking by Station](speech-and-station){.book-link}). Ordinary eighteenth-century conversation was wordier than ours, packed with stock phrases, colorful verbs, proverbs, and connective tissue we've since streamlined away — but it moved and it played. People joked, argued, gossiped, flattered, and swore. The texture is different from modern English; the temperature is not.
+Modern interpreters new to the material often overcorrect toward formality — stiff postures, stately vocabulary, everyone sounding like they're reading a proclamation. That's a mistake for nearly every character except when a scene specifically calls for formal or "polite" register (which I cover in [Speaking by Station](speech-and-station){.book-link}). Ordinary eighteenth-century conversation was wordier than ours, packed with stock phrases, colorful verbs, proverbs, and connective tissue we've since streamlined away — but it moved and it played. People joked, argued, gossiped, flattered, and swore. The texture is different from modern English; the temperature is not.
 
 ::: {.term}
 > **Register** — The level of formality or social polish appropriate to a given speaker, audience, and situation. A single eighteenth-century Virginian might move between several registers in one day: plain talk with the overseer, jovial banter with a friend, careful "words of course" with the governor's wife.
@@ -43,12 +43,12 @@ Modern interpreters new to the material often overcorrect toward formality — s
 Every chapter in this book will hand you period constructions — a form of address, a way of forming a negative, a proverb, a verb form that's drifted since 1770. The temptation, especially early on, is to use all of them, all the time, as densely as you can pack them in. Resist it. Real speakers of any era do not deploy every marked feature of their dialect in every sentence; they use a handful of tells, consistently, against a backdrop of otherwise unremarkable speech. Overloading your dialogue with archaisms reads as costume, not character, and it slows guests down instead of drawing them in.
 
 ::: {.tip}
-> Pick two or three features from this book that suit your character — a particular way of greeting people, one recurring grammatical quirk, a favorite oath or filler word — and use them consistently. Consistency reads as authentic. Density reads as a performance of "old-timey talk."
+> Pick two or three features I've covered that suit your character — a particular way of greeting people, one recurring grammatical quirk, a favorite oath or filler word — and use them consistently. Consistency reads as authentic. Density reads as a performance of "old-timey talk."
 :::
 
 ## Speech Reflects Station
 
-Because so much of eighteenth-century social life ran on visible rank, the language available to a speaker depended heavily on who they were and who they were speaking to. A minister's wife, a tobacco planter, a journeyman printer, an overseer, and an enslaved field hand did not have equal access to the same vocabulary, and they would not have wanted to sound alike even if they did. Throughout this book, features are flagged by the kind of character they best suit — gentry, middling, poor and uneducated, elderly, or specifically regional to Virginia — so that you can build a voice that fits your character's specific place in that world, rather than a single generic "past-tense voice" that erases those distinctions.
+Because so much of eighteenth-century social life ran on visible rank, the language available to a speaker depended heavily on who they were and who they were speaking to. A minister's wife, a tobacco planter, a journeyman printer, an overseer, and an enslaved field hand did not have equal access to the same vocabulary, and they would not have wanted to sound alike even if they did. Throughout, I flag features by the kind of character they best suit — gentry, middling, poor and uneducated, elderly, or specifically regional to Virginia — so that you can build a voice that fits your character's specific place in that world, rather than a single generic "past-tense voice" that erases those distinctions.
 
 ::: {.caution}
 > Class markers cut both ways. A gentry character who slips into "low" speech patterns, or a laborer who suddenly sounds like a Lowth-quoting grammarian, will strike attention listeners as a costume error just as surely as a wristwatch would. Match your vocabulary to your character's station, not just to the century.

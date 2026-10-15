@@ -1,3 +1,7 @@
+---
+_$_import: conversation
+---
+
 ::: {.learning}
 Learning Objectives
 
@@ -42,6 +46,32 @@ Try converting each one twice: once as a gentry character, once as a plain or lo
 
 ::: {.tip}
 > Recruit a colleague and take turns feeding each other modern sentences to convert on the spot. This is far more useful than converting sentences alone, because it forces you to produce period speech under the same kind of real-time pressure a guest conversation creates.
+:::
+
+## Practice: A Conversation in May 1775
+
+Converting single sentences builds the reflex. A sustained conversation tests whether the reflex holds when you also have to decide what to say. The exercise below sets up a spoken role-play with an AI assistant: any assistant with a voice mode, such as ChatGPT, Claude, Gemini, or Meta AI. The assistant plays your neighbor and stays in period. It won't correct you during the scene. Afterward it gives you a short scorecard on your historical reasoning, your period idiom, and how well you stayed in character.
+
+::: {.conversation #minutemen language="18th-century English" place="A farm in rural Connecticut" date="May 30, 1775" ai-role="Josiah Wells, nineteen, a farmer's son from the next farm over, who is eager to enlist and march for Boston" learner-role="A young man of the same town and about the same age, not yet decided whether to go" ends="end scene"}
+
+::: scene
+Five weeks after the fighting at Lexington and Concord, militia from all over New England are camped around Boston, keeping the King's troops penned in the town. Connecticut's assembly has voted to raise regiments, and officers are enlisting men in the neighborhood. Two young neighbors meet at the fence between their fathers' fields during corn planting and argue over whether to go. On one side are duty, liberty, and the news from Boston. On the other are family, the farm, the planting, and the danger of taking up arms against the King. Josiah means to go and wants his friend to come with him.
+:::
+
+::: evaluate
+- **Historical argument**: reasons for and against going fit what a young Connecticut farmer could know and care about on May 30, 1775, with no hindsight about later events.
+- **Period idiom and structure**: forms of address, pronoun and verb forms, contractions, connectors, proverbs, and exclamations from this book, used naturally and consistently rather than piled into single sentences.
+- **Staying in character**: no modern words or fillers, and anything out of period handled the way a person of 1775 would handle it.
+:::
+
+::: notes
+Josiah has heard only what a Connecticut farmer could have heard by May 30, 1775: the fighting at Lexington and Concord, the camps around Boston, the taking of Fort Ticonderoga, and talk of the Congress sitting at Philadelphia. He knows nothing of later events such as Bunker Hill or the Declaration of Independence.
+:::
+
+:::
+
+::: {.tip}
+> Before you start, pick two or three habits from your feature sheet and try to use each one at least twice. Run the scene again on another day with different habits, and compare the scorecards.
 :::
 
 ## Common Mistakes

@@ -78,6 +78,8 @@ Five weeks after the fighting at Lexington and Concord, militia from all over Ne
 
 ::: notes
 Josiah has heard only what a Connecticut farmer could have heard by May 30, 1775: the fighting at Lexington and Concord, the camps around Boston, the taking of Fort Ticonderoga, and talk of the Congress sitting at Philadelphia. He knows nothing of later events such as Bunker Hill or the Declaration of Independence.
+
+Speech recognition often mishears period words. When "I" or "eye" stands alone or opens a reply as an answer, it means *aye* (yes). Likewise, "neigh" or "nae" means *nay*; "air" or "err" before a clause means *ere* (before); "prey" means *pray*; and "tis" or "twas" means *'tis* or *'twas*.
 :::
 
 :::

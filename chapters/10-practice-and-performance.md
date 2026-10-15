@@ -58,9 +58,21 @@ Converting single sentences builds the reflex. A sustained conversation tests wh
 Five weeks after the fighting at Lexington and Concord, militia from all over New England are camped around Boston, keeping the King's troops penned in the town. Connecticut's assembly has voted to raise regiments, and officers are enlisting men in the neighborhood. Two young neighbors meet at the fence between their fathers' fields during corn planting and argue over whether to go. On one side are duty, liberty, and the news from Boston. On the other are family, the farm, the planting, and the danger of taking up arms against the King. Josiah means to go and wants his friend to come with him.
 :::
 
+::: speech
+- Say *you* to everyone. *Thou*, *thee*, and *thine* had nearly died out of everyday speech by 1775, surviving mainly among Quakers and some English dialect speakers. Josiah is neither, so he says *you*, with at most one *thee* in the whole scene, at a moment of strong feeling. Nobody aims *thou* at someone above them in rank.
+- Avoid stage-archaic words such as *forsooth*, *verily*, *prithee*, *hath*, *doth*, and *-eth* endings. People in 1775 said *has* and *does*.
+- Use contractions freely: *don't*, *can't*, *won't*, *'tis*, *'twas*, *a'n't*, *sha'n't*.
+- Use *you was* and loose agreement (*the news and the talk was all of Boston*). Skip *whom*; *it was him* and *between you and I* are fine.
+- Form questions without *do*: *Has he a musket?*, *What say you?* Soften a question with *Pray*.
+- Use *for* to mean "because", *only* for a mid-sentence "but", and now and then *ere* or *lest*.
+- Josiah is a plain-spoken farmer's son, not a gentleman. He uses double negatives (*I don't know nothing of it*), a trailing *neither*, clauses run together with *and*, *for*, and *as*, exaggeration (*as fine a day as ever I see*), *as to...*, and *I say*. He throws the other speaker's word back at him (*Planting! Why, the planting will keep.*).
+- Reach for period fillers and interjections (*well*, *why*, *come*, *pray*, *in truth*; *Lord!*, *Pish!*, *Pshaw!*, *Fie!*) and now and then a proverb (*Make hay while the sun shines*). Say *Are you well?*, not "Are you okay?", and *I must*, not "I have to".
+- Spread these habits through the conversation instead of stacking several in one sentence. The goal is a person talking, not a costume.
+:::
+
 ::: evaluate
 - **Historical argument**: reasons for and against going fit what a young Connecticut farmer could know and care about on May 30, 1775, with no hindsight about later events.
-- **Period idiom and structure**: forms of address, pronoun and verb forms, contractions, connectors, proverbs, and exclamations from this book, used naturally and consistently rather than piled into single sentences.
+- **Period idiom and structure**: forms of address, pronoun and verb forms (*you* nearly always, *thou* rarely if ever), contractions, connectors, proverbs, and exclamations from this book, used naturally and consistently rather than piled into single sentences.
 - **Staying in character**: no modern words or fillers, and anything out of period handled the way a person of 1775 would handle it.
 :::
 

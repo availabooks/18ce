@@ -71,5 +71,6 @@
     }
   },
   "system": "dev",
-  "heroImage": "hero.jpg"
+  "heroImage": "hero.jpg",
+  "audioEnabled": true
 }
